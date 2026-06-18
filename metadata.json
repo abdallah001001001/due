@@ -1,0 +1,6 @@
+{
+  "name": "Deutsch Trainer Pro",
+  "description": "An interactive, modern application for learning and mastering the German language, starring Gemini AI sentence generation, word categorization, quiz modes, grammatical cases, and performance analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
